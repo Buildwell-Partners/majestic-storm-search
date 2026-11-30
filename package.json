@@ -1,0 +1,1 @@
+{"name":"majestic-storm-search","version":"1.0.0","private":true,"type":"module","scripts":{"build-base":"node pipeline/build-base.mjs","update":"node pipeline/update.mjs","serve":"node pipeline/serve.mjs"},"engines":{"node":">=20"}}

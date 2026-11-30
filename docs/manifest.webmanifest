@@ -1,0 +1,16 @@
+{
+  "name": "Majestic Storm & Search",
+  "short_name": "Storm & Search",
+  "description": "Find Denver-area ZIP codes where recent hail, wind, snow or rain may have damaged roofs and siding.",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#E02B20",
+  "icons": [
+    { "src": "img/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "img/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "img/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
